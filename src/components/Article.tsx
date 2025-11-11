@@ -1,9 +1,11 @@
 import React from 'react'
+import { IGetArticles } from '../app/blogs/page'
 
-const Article = () => {
+const Article = ({id,title,description} : IGetArticles) => {
   return (
         <div className='shadow p-4'>
-          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus commodi sed laboriosam, odio porro sapiente, ipsum illo quidem, quisquam recusandae aperiam eveniet sit! Dolorem animi delectus illum alias, placeat libero?</p>
+          <h2 className='font-bold text-2xl'>{title}</h2>
+          <p>{description}</p>
         </div>
   )
 }
