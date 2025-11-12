@@ -1,7 +1,11 @@
 import React from 'react';
 
 
-const Container = ({children} : {children : React.ReactNode}) => {
+interface TypeChildren{
+   children : React.ReactNode
+}
+
+function Container({children} : TypeChildren){
   return (
     <div className='container mx-auto'>
       {children}
